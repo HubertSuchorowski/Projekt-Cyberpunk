@@ -1,0 +1,74 @@
+# =========================
+# C++ / CMake / VS
+# =========================
+
+# Build
+build/
+cmake-build-*/
+out/
+bin/
+Debug/
+Release/
+RelWithDebInfo/
+MinSizeRel/
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+compile_commands.json
+CMakeUserPresets.json
+
+# Presets (opcjonalnie: jeśli dzielisz projekt -> commituj, jeśli nie -> ignoruj)
+# CMakePresets.json
+
+# Visual Studio
+.vs/
+*.VC.db
+*.VC.opendb
+*.VC.db-shm
+*.VC.db-wal
+*.sln.docstates
+*.user
+*.suo
+*.VC.db
+
+# VSCode
+.vscode/
+
+# IntelliSense / Copilot cache
+**/CopilotIndices/
+**/FileContentIndex/
+
+# SQLite / cache DBs
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+
+# Objects / binaries
+*.o
+*.obj
+*.exe
+*.out
+*.a
+*.so
+*.dll
+*.lib
+
+# Debug
+*.pdb
+*.dSYM/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temp
+*.tmp
+*.swp
+*~
